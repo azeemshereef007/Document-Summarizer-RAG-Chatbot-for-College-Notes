@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+sentence-transformers
+chromadb
+openai
+pytesseract
+pdfplumber
+Pillow
+python-dotenv
+requests
+ollama
